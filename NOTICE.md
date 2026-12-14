@@ -37,7 +37,7 @@ or directed toward commercial advantage or monetary compensation."
 - Bundling the content into a product or service you charge for.
 
 If you're unsure which side of the line your use falls on, email
-hello@unvibe.org — we'd rather have a quick conversation than a
+dominik@unvibe.org — we'd rather have a quick conversation than a
 misunderstanding.
 
 ## Why two licenses?
